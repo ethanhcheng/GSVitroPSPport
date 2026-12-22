@@ -6,3 +6,29 @@
 /PSP/
 /RubyProbe.PBP
 /RubyProbe.SFO
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+__pycache__/
+
+# Local agent tooling and governance scaffold: never published
+.claude/
+.codex/
+.cursor/
+/.agent-governance-manifest.json
+/AGENTS.md
+/CLAUDE.md
+/BOOTSTRAPPER_SPEC.md
+/projectbootstrapper.txt
+/plans/
+/rulesets/
+/scripts/sync-agent-rules.sh
+/scripts/create-implementation-doc.sh
+/scripts/verify-plans-workflow.sh
+
+# Local secrets
+.env
+.env.*
